@@ -1,7 +1,7 @@
 
 import { FolderOpen, House, Send, UserRound } from "lucide-react";
 import { BsGithub, BsLinkedin } from "react-icons/bs";
-import { FaTelegram, FaXTwitter } from "react-icons/fa6";
+import { FaInstagram, FaTelegram, FaXTwitter } from "react-icons/fa6";
 
 export const navLinks = [
     {
@@ -68,5 +68,23 @@ export const footerLinks = [
         id: 4,
         url: 'https://t.me/defifuture7',
         icon: FaTelegram
+    },
+]
+
+export const sideSocialLinks = [
+    {
+        id: 1,
+        url: 'https://www.instagram.com/ememprinceson_',
+        icon: FaInstagram
+    },
+    {
+        id: 2,
+        url: 'https://x.com/techlastborn',
+        icon: FaXTwitter
+    },
+    {
+        id: 3,
+        url: 'https://github.com/Yukinari7',
+        icon: BsGithub
     },
 ]

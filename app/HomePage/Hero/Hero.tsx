@@ -5,6 +5,9 @@ import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { MessagesSquare } from 'lucide-react';
 import Image from 'next/image';
+import { FaInstagram } from 'react-icons/fa6';
+import { sideNavLinks, sideSocialLinks } from '@/constant/constant';
+import { link } from 'fs/promises';
 
 
 type HeroProps = {
@@ -14,8 +17,8 @@ type HeroProps = {
 const Hero = ({startAnimation}: HeroProps) => {
 const [show, setShow] = useState(false);
   return (
-    <div>
-    <div className='w-[90%] relative mx-auto  gap-4 items-start xl:h-[100vh] h-[90vh] md:h-[50vh] justify-center flex flex-col'>
+    <div className='w-[90%] relative mx-auto md:flex justify-between items-center'>
+    <div className='gap-4 items-start xl:h-[100vh] h-[90vh] md:h-[50vh] justify-center flex flex-col'>
       <h1 className='text-5xl font-semibold xl:text-[5rem] lg:text-6xl md:text-6xl [font-family:var(--font-clash)] lg:[font-family:var(--font-antar)]'>
         <motion.span className="block" initial={{ opacity: 0, y: 60, filter: "blur(10px)" }}
           animate={startAnimation
@@ -52,6 +55,18 @@ const [show, setShow] = useState(false);
       </div>
     </div>
     <ContactModal show={show} setShow={setShow}/>
+    <div className='hidden lg:flex flex-col gap-4'>
+      {sideSocialLinks.map((link)=>{
+        const Icon = link.icon
+        return(
+          <a href={link.url}>
+              <Icon size={25} className='cursor-pointer dark:text-gray-300 hover:text-gray-600 dark:hover:text-gray-400 transition-all 
+              duration-300'/>
+          </a>
+        )
+      })}
+
+    </div>
     </div>
   )
 }
