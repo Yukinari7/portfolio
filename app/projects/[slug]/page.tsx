@@ -35,6 +35,13 @@ export default async function ProjectPage({ params }: Props) {
 const nextProject =
 projectPage[(currentIndex + 1) % projectPage.length];
 
+const bannerStyles = {
+  desktop: "w-full",
+  laptop: "w-full md:w-[900px] mx-auto",
+  tablet: "w-full md:w-[700px] mx-auto",
+  mobile: "w-full max-w-[250px] mx-auto",
+} as const;
+
   return (
     <div className="pt-20 pb-10 w-[90%] mx-auto">
         <BackButton/>
@@ -65,7 +72,7 @@ projectPage[(currentIndex + 1) % projectPage.length];
 
       <div className="my-10">
         <Image src={project.banner} alt={project.title} width={1920} height={1080} priority
-        className="w-full h-auto border border-neutral-200 dark:border-neutral-800"/>
+        className={`${bannerStyles[project.bannerType as keyof typeof bannerStyles]} h-auto rounded-xl border border-neutral-200 dark:border-neutral-800`}/>
       </div>
 
       <div className="w-full border border-b border-gray-600 dark:border-gray-600"></div>

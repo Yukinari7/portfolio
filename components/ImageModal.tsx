@@ -48,7 +48,7 @@ export default function ImageModal({ images, currentIndex, setCurrentIndex, onCl
         <img 
           src={images[currentIndex].image} 
           alt={images[currentIndex].label} 
-          className="w-auto h-auto max-w-[85vw] max-h-[80vh] border-2 border-white/10 rounded shadow-lg"
+          className="w-auto h-auto max-w-[85vw] max-h-[80vh] border-2 border-white/10 rounded-xl shadow-lg"
         />
 
         {/* 4. Side Buttons (Floating circular arrows) */}

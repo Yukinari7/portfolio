@@ -1,7 +1,7 @@
 import { InfoIcon, Globe, Pencil, Smartphone } from "lucide-react";
 import { CgCodeSlash } from "react-icons/cg";
 import { FaGithub } from "react-icons/fa6";
-import { SiExpo, SiNextdotjs, SiNodedotjs, SiPostgresql, SiReact, SiTailwindcss } from "react-icons/si";
+import { SiAppwrite, SiExpo, SiNextdotjs, SiNodedotjs, SiPostgresql, SiReact, SiTailwindcss } from "react-icons/si";
 
 export const cardData = [
     {
@@ -163,6 +163,7 @@ export const project = [
             
         },
     ],
+    layout: "desktop",
     image: "/images/doughvy.png",
   },
   {
@@ -187,6 +188,7 @@ export const project = [
             
         },
     ],
+    layout: "desktop",
     image: "/images/Hollis.webp",
   },
   {
@@ -210,6 +212,7 @@ export const project = [
             
         },
     ],
+    layout: "desktop",
     image: "/images/xenex.png",
   },
   {
@@ -233,31 +236,32 @@ export const project = [
             
         },
     ],
+    layout: "desktop",
     image: "/images/xenex.png",
   },
   {
     id: 5,
-    slug: "fintech-mobile-app",
+    slug: "zeeks-snack-app",
     status:"IN PROGRESS",
     category: "Mobile App",
     icon: Smartphone,
-    label: "FMA",
-    description: "FMA is a secure friction-free personal finance application prioritizing responsive interactions and transaction integrity. With secure localized biometric device authentication...",
+    label: "Zeeks",
+    description: "Zeeks is a mobile snack and fast-food delivery application built around low-friction, impulse buying. Designed for speed and visual appeal, the app allows users to browse foreign snacks...",
     tools: [
-      {icon: SiExpo, label:"Expo"},
       {icon: SiReact, label: "React Native"},
-      {icon: SiTailwindcss, label: "Native Wind"},
-      {icon: SiPostgresql, label: "PostgreSQL"},
-      {icon: SiNodedotjs, label: "Node.js"}
+      {icon: SiExpo, label: "Expo"},
+      {icon: SiAppwrite, label: "Appwrite"},
+      {icon: SiPostgresql, label: "PostgreSQL"}
     ],
     links: [
         {
-            slug: "stack-up",
+            slug: "zeeks-snack-app",
             icon: InfoIcon
             
         },
     ],
-    image: "/images/xenex.png",
+    layout: "mobile",
+    images: ["/images/ZeeksHome.png", "/images/ZeeksSS.png", "/images/ZeeksCS.png"]
   },
 ]
 
@@ -271,10 +275,11 @@ export const projectPage = [
     overview: "EPT is a modern full-stack event management platform designed to simplify event organization, booking coordination and attendee management through a seamless digital experience allowing users to create, manage and schedule events efficiently.",
     status: "In development",
     banner: "/images/",
+    bannerType: "desktop",
     gallery: [
-      {image: "/images/food-1.webp", label: ""},
-      {image: "/images/food-2.webp", label: ""},
-      {image: "/images/food-2.webp", label: ""}
+      {image: "/images/food-1.webp", label: "", type: "desktop",},
+      {image: "/images/food-2.webp", label: "", type: "desktop",},
+      {image: "/images/food-2.webp", label: "", type: "desktop",}
     ],
 
     stack: [
@@ -306,10 +311,11 @@ export const projectPage = [
     overview: "Hollis is a booking platform designed to simplify reservations and elevate the guest experience. The system enables users to explore available rooms, make secure bookings, manage reservations and experience a seamless hospitality journey through an intuitive and responsive interface.",
     status: "Completed",
     banner: "/images/Hollis.webp",
+    bannerType: "desktop",
     gallery: [
-      {image: "/images/hollis-admin-dashboard.webp", label: "Admin dashboard"},
-      {image: "/images/hollis-booking.webp", label: "Booking page"},
-      {image: "/images/hollis-room.webp", label: "Rooms View"}
+      {image: "/images/hollis-admin-dashboard.webp", label: "Admin dashboard", type: "desktop",},
+      {image: "/images/hollis-booking.webp", label: "Booking page", type: "desktop",},
+      {image: "/images/hollis-room.webp", label: "Rooms View", type: "desktop",}
     ],
     stack: [
       "Next.js",
@@ -342,10 +348,11 @@ export const projectPage = [
     overview: ".",
     status: "Completed",
     banner: "/images/food-banner.webp",
+    bannerType: "desktop",
     gallery: [
-      {image: "/images/food-1.webp", label: ""},
-      {image: "/images/food-2.webp", label: ""},
-      {image: "/images/food-2.webp", label: ""}
+      {image: "/images/food-1.webp", label: "", type: "desktop",},
+      {image: "/images/food-2.webp", label: "", type: "desktop",},
+      {image: "/images/food-2.webp", label: "", type: "desktop",}
     ],
     stack: [
       "Resend",
@@ -371,10 +378,11 @@ export const projectPage = [
     overview: "411 is a modern full-stack e-commerce platform built to deliver a fast, scalable and seamless online shopping experience. The application combines a high-performance storefront with a headless content management architecture powered by Sanity, enabling dynamic product management, flexible content delivery and efficient store administration.",
     status: "In progress",
     banner: "/images/xenex.png",
+    bannerType: "desktop",
     gallery: [
-      {image: "/images/food-1.webp", label: ""},
-      {image: "/images/food-2.webp", label: ""},
-      {image: "/images/food-2.webp", label: ""}
+      {image: "/images/food-1.webp", label: "", type: "desktop",},
+      {image: "/images/food-2.webp", label: "", type: "desktop",},
+      {image: "/images/food-2.webp", label: "", type: "desktop",}
     ],
     stack: [
       "Next.js",
@@ -396,31 +404,39 @@ export const projectPage = [
   },
 
   {
-    slug: "fintech-mobile-app",
-    title: "FMA",
-    description: "A premium finance platform focused on clean UI and absolute transaction integrity.",
-    overview: "FMA is a secure friction-free personal finance application prioritizing responsive interactions and transaction integrity.",
-    status: "In progress",
-    banner: "/images/xenex.png",
+    slug: "zeeks-snack-app",
+    title: "Zeeks",
+    description: "A mobile snack and fast-food delivery application, designed for speed and visual appeal",
+    overview: "Zeeks is a mobile snack and fast-food delivery application built around low-friction, impulse buying. Designed for speed and visual appeal, the app allows users to browse local snacks, drinks, and grills, quickly build a cart with single-tap quick-add actions, and track their order through a streamlined checkout flow.",
+    status: "Completed",
+    banner: "/images/ZeeksHome.png",
+    bannerType: "mobile",
     gallery: [
-      {image: "/images/food-1.webp", label: ""},
-      {image: "/images/food-2.webp", label: ""},
-      {image: "/images/food-2.webp", label: ""}
+      {image: "/images/ZeeksHome.png", label: "Android Home Screen", type: "mobile",},
+      {image: "/images/ZeeksSS.png", label: "Snack Screen", type: "mobile",},
+      {image: "/images/ZeeksCS.png", label: "Carts Screen", type: "mobile",},
+      {image: "/images/ZeeksPS.png", label: "Payment Status Screen", type: "mobile",},
+      {image: "/images/ZeeksoS.png", label: "Order List Screen", type: "mobile",},
+      {image: "/images/ZeeksIOSHome.jpeg", label: "IOS Home Screen", type: "mobileIOS",},
+      {image: "/images/ZeeksIOSss.jpeg", label: "Snack Screen", type: "mobileIOS",},
+      {image: "/images/ZeeksIOScs.jpeg", label: "Cart Screen", type: "mobileIOS",},
+      {image: "/images/ZeeksIOSps.jpeg", label: "Orders Screen", type: "mobileIOS",},
     ],
     stack: [
       "Expo",
       "React Native",
       "postgreSQL",
-      "Tailwind CSS (Native wind)",
+      "Native wind",
       "Biometrics API",
     ],
     features: [
-      "Ledger balance with custom category spending controls",
-      "Digital wallet generation & balance transfers via custom QR code scanning",
-      "Authentication",
+      "Modern Floating Tab Bar Navigation",
+      "Impulse-Optimized Home Feed",
+      "Context-Aware Screen Layouts",
+      "Custom Brand Typography",
     ],
-    challenge: "Pulling active financial balances and dynamic charts over fluctuating mobile network grids created noticeable data rendering stutters",
-    solution: "Designed an internal background syncing algorithm paired with local persistent storage caching. Giving optimistic updates and immediate feedbacks regardless of connection speeds",
+    challenge: "Tab Bar Clutter on Checkout, Floating Bar Obstructing Content, Asset Import Resolution Errors, iOS TextInput Custom Font Reversion",
+    solution: "Separated screens into a (tabs) layout group for main views and declared modal routes, Added explicit bottom clearance to scrollable containers, Refactored imports to double parent steps and configured path aliases lastly I Identified native iOS font conflicts and removed redundancies.",
     hideLiveButton: true,
   },
 ];
@@ -449,6 +465,7 @@ export const projectData = [
             
         },
     ],
+    layout: "desktop",
     image: "/images/xenex-project.webp",
   },
     {
@@ -474,6 +491,7 @@ export const projectData = [
             
         },
     ],
+    layout: "desktop",
     image: "/images/Hollis.webp",
   },
     {
@@ -498,6 +516,7 @@ export const projectData = [
             
         },
     ],
+    layout: "desktop",
     image: "/images/xenex.png",
   },
   
@@ -523,18 +542,19 @@ export const projectData = [
             
         },
     ],
+    layout: "desktop",
     image: "/images/xenex.png",
   },
 
   {
     id: 5,
-    slug: "fintech-mobile-app",
-    status:"IN PROGRESS",
+    slug: "zeeks-snack-app",
+    status:"COMPLETED",
     group: "Mobile App",
     category: "All",
     icon: Smartphone,
-    label: "FMA",
-    description: "FMA is a secure friction-free personal finance application prioritizing responsive interactions and transaction integrity. With secure localized biometric device authentication...",
+    label: "Zeeks",
+    description: "Zeeks is a mobile snack and fast-food delivery application built around low-friction, impulse buying. Designed for speed and visual appeal, the app allows users to browse foreign snacks...",
     tools: [
       {icon: SiExpo, label:"Next.js"},
       {icon: SiReact, label: "React"},
@@ -543,12 +563,13 @@ export const projectData = [
     ],
     links: [
         {
-            slug: "fintech-mobile-app",
+            slug: "zeeks-snack-app",
             icon: InfoIcon
             
         },
     ],
-    image: "/images/xenex.png",
+    layout: "mobile",
+    images: ["/images/ZeeksHome.png", "/images/ZeeksSS.png", "/images/ZeeksCS.png"]
   },
   {
     id: 6,
@@ -572,6 +593,7 @@ export const projectData = [
             
         },
     ],
+    layout: "desktop",
     image: "/images/doughvy.png",
     },
     {
@@ -596,6 +618,7 @@ export const projectData = [
             
         },
     ],
+    layout: "desktop",
     image: "/images/doughvy.png",
     },
     {
@@ -620,6 +643,7 @@ export const projectData = [
             
         },
     ],
+    layout: "desktop",
     image: "/images/xenex.png",
   },
   {
@@ -644,30 +668,32 @@ export const projectData = [
             
         },
     ],
+    layout: "desktop",
     image: "/images/xenex.png",
   },
     {
     id: 10,
-    slug: "fintech-mobile-app",
-    status:"IN PROGRESS",
+    slug: "zeeks-snack-app",
+    status:"COMPLETED",
     group: "Mobile App",
     category: "Mobile App",
     icon: Smartphone,
-    label: "FMA",
-    description: "FMA is a secure friction-free personal finance application prioritizing responsive interactions and transaction integrity.",
+    label: "Zeeks",
+    description: "Zeeks is a mobile snack and fast-food delivery application built around low-friction, impulse buying. Designed for speed and visual appeal, the app allows users to browse foreign snacks...",
     tools: [
-      {icon: SiExpo, label:"Next.js"},
-      {icon: SiReact, label: "React"},
-      {icon: SiNodedotjs, label: "Node.js"},
+      {icon: SiReact, label: "React Native"},
+      {icon: SiExpo, label: "Expo"},
+      {icon: SiAppwrite, label: "Appwrite"},
       {icon: SiPostgresql, label: "PostgreSQL"}
     ],
     links: [
         {
-            slug: "fintech-mobile-app",
+            slug: "zeeks-snack-app",
             icon: InfoIcon
             
         },
     ],
-    image: "/images/xenex.png",
+    layout: "mobile",
+    images: ["/images/ZeeksHome.png", "/images/ZeeksSS.png", "/images/ZeeksCS.png"]
   }
 ]
