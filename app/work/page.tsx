@@ -90,7 +90,7 @@ const [activeCard, setActiveCard] = useState<number | null>(null);
                             })}
                           </div>
                           </div>
-                          <p className="text-sm dark:text-gray-400 text-gray-700">{project.description}</p>
+                          <p className="text-base dark:text-gray-400 text-gray-700 line-clamp-3">{project.description}</p>
                           <div className="flex flex-wrap gap-2 text-sm">
                             {project.tools.map((tool, index)=>{
                               const Icon = tool.icon;

@@ -1,7 +1,7 @@
 import { InfoIcon, Globe, Pencil, Smartphone } from "lucide-react";
 import { CgCodeSlash } from "react-icons/cg";
 import { FaGithub } from "react-icons/fa6";
-import { SiAppwrite, SiExpo, SiNextdotjs, SiNodedotjs, SiPostgresql, SiReact, SiTailwindcss } from "react-icons/si";
+import { SiAppwrite, SiExpo, SiNextdotjs, SiNodedotjs, SiOpenai, SiPostgresql, SiReact, SiTailwindcss } from "react-icons/si";
 
 export const cardData = [
     {
@@ -193,27 +193,27 @@ export const project = [
   },
   {
     id: 3,
-    slug: "xenex",
-    status:"",
-    category: "Website",
+    slug: "aires-ai-resume-reviewer",
+    status:"COMPLETED",
+    category: "Website • Ai Resume Reviewer",
     icon: Globe,
-    label: "Xenex",
-    description: "Designed & Built a modern solar energy website focused on clean UI, responsive performance and clear service representation using modern web technologies.",
+    label: "Aires",
+    description: "Aires is a modern full-stack web application designed to help job seekers instantly evaluate, score, and optimize their resumes against industry standards and specific job descriptions.",
     tools: [
       {icon: SiNextdotjs, label:"Next.js"},
       {icon: SiReact, label: "React"},
       {icon: SiTailwindcss, label: "Tailwind css"},
-      {icon: SiNodedotjs, label: "Node.js"}
+      {icon: SiOpenai, label: "Open Ai"}
     ],
     links: [
         {
-            slug: "xenex",
+            slug: "aires-ai-resume-reviewer",
             icon: InfoIcon
             
         },
     ],
     layout: "desktop",
-    image: "/images/xenex.png",
+    image: "/images/aires.png",
   },
   {
     id: 4,
@@ -342,12 +342,12 @@ export const projectPage = [
   },
 
   {
-    slug: "xenex",
-    title: "Xenex",
-    description: "A premium engineering platform providing architectures for renewable energy adoption.",
-    overview: ".",
+    slug: "aires-ai-resume-reviewer",
+    title: "Aires",
+    description: "Built to help job seekers instantly evaluate, score, and optimize their resumes against industry standards and specific job descriptions.",
+    overview: "is a modern full-stack web application designed to help job seekers instantly evaluate, score, and optimize their resumes against industry standards and specific job descriptions. By leveraging PDF text extraction and OpenAI's structured LLM models, ResumeAI transforms static resumes into actionable, data-driven career insights in seconds.",
     status: "Completed",
-    banner: "/images/food-banner.webp",
+    banner: "/images/aires.png",
     bannerType: "desktop",
     gallery: [
       {image: "/images/food-1.webp", label: "", type: "desktop",},
@@ -355,20 +355,23 @@ export const projectPage = [
       {image: "/images/food-2.webp", label: "", type: "desktop",}
     ],
     stack: [
-      "Resend",
+      "Next.js",
       "React",
-      "MongoDB",
+      "JavaScript",
       "Tailwind CSS",
+      "OpenAi"
     ],
     features: [
-        "Engineered premium visual interface",
-        "Interactive, touch-optimized swiper grids",
-        "Dedicated lead generation layout"
+        "PDF Text Extraction",
+        "Job Description Matching",
+        "Dynamic Scoring System",
+        "Actionable Feedback Engine",
+        "Zero-Friction Access"
     ],
-    challenge: "Utilizng classic client-side script integrations directly on the primary viewport caused substantial Total Blocking Time (TBT), tanking early mobile optimization efforts down to 43.",
-    solution: "Re-architected core scripts into custom server-side API routes utilizing Next.js App routes. Extracted complex packages entirely away from the main client thread, allowing the initial bundle sizes to plummet.",
-    liveLink: "",
-    githubLink:"",
+    challenge: "pdf-parse relies on Node.js native filesystem modules (fs), which can fail or throw build errors when deployed to serverless environments like Vercel or Netlify functions, Serverless functions (like Vercel API routes) have body size limits (typically 4.5MB). Uploading large, multi-page PDFs can cause 413 Payload Too Large errors, Occasionally, an LLM might omit a required key in the JSON response or return truncated output if the extracted resume text is very long.",
+    solution: "Using pdf-parse/lib/pdf-parse.js, Adding frontend validation to restrict upload file sizes to under 4MB before sending the request to your backend, Using OpenAI's response_format alongside a strict system prompt, and set max_tokens appropriately to prevent output truncation.",
+    liveLink: "https://https://aires-ai-resume-reviewer.vercel.app",
+    githubLink:"https://github.com/Yukinari7/Aires-AI-Resume-Reviewer",
   },
 
   {
@@ -496,28 +499,29 @@ export const projectData = [
   },
     {
     id: 3,
-    slug: "xenex",
-    status:"",
-    group: "Website",
+    slug: "aires-ai-resume-reviewer",
+    status:"COMPLETED",
+    group: "Website • Ai Resume Reviewer",
     category: "All",
     icon: Globe,
-    label: "Xenex",
-    description: "Designed & Built a modern solar energy website focused on clean UI, responsive performance and clear service representation using modern web technologies.",
+    label: "Aires",
+    description: "Aires is a modern full-stack web application designed to help job seekers instantly evaluate, score, and optimize their resumes against industry standards and specific job descriptions.",
     tools: [
       {icon: SiNextdotjs, label:"Next.js"},
       {icon: SiReact, label: "React"},
       {icon: SiTailwindcss, label: "Tailwind css"},
-      {icon: SiNodedotjs, label: "Node.js"}
+      {icon: SiNodedotjs, label: "Node.js"},
+      {icon: SiOpenai, label: "OpenAi"}
     ],
     links: [
         {
-            slug: "xenex",
+            slug: "aires-ai-resume-reviewer",
             icon: InfoIcon
             
         },
     ],
     layout: "desktop",
-    image: "/images/xenex.png",
+    image: "/images/aires.png",
   },
   
   {
@@ -609,7 +613,8 @@ export const projectData = [
       {icon: SiNextdotjs, label:"Next.js"},
       {icon: SiReact, label: "React"},
       {icon: SiTailwindcss, label: "Tailwind css"},
-      {icon: SiNodedotjs, label: "Node.js"}
+      {icon: SiNodedotjs, label: "Node.js"},
+      {icon: SiPostgresql, label: "PostgreSQL"}
     ],
     links: [
         {
@@ -619,22 +624,23 @@ export const projectData = [
         },
     ],
     layout: "desktop",
-    image: "/images/doughvy.png",
+    image: "/images/Hollis.webp",
     },
     {
     id: 8,
-    slug: "xenex",
-    status:"",
-    group: "Website",
+    slug: "aires-ai-resume-reviewer",
+    status:"COMPLETED",
+    group: "Website • Ai Resume Reviewer",
     category: "Web",
     icon: Globe,
-    label: "Xenex",
-    description: "Designed & Built a modern solar energy website focused on clean UI, responsive performance and clear service repreentation using modern web technologies.",
+    label: "Aires",
+    description: "Aires is a modern full-stack web application designed to help job seekers instantly evaluate, score, and optimize their resumes against industry standards and specific job descriptions.",
     tools: [
       {icon: SiNextdotjs, label:"Next.js"},
       {icon: SiReact, label: "React"},
       {icon: SiTailwindcss, label: "Tailwind css"},
-      {icon: SiNodedotjs, label: "Node.js"}
+      {icon: SiNodedotjs, label: "Node.js"},
+      {icon: SiOpenai, label: "OpenAi"}
     ],
     links: [
         {
@@ -644,7 +650,7 @@ export const projectData = [
         },
     ],
     layout: "desktop",
-    image: "/images/xenex.png",
+    image: "/images/aires.png",
   },
   {
     id: 9,

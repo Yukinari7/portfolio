@@ -51,7 +51,7 @@ const bannerStyles = {
           <h1 className="text-4xl lg:text-6xl font-bold [font-family:var(--font-clash)] lg:[font-family:var(--font-antar)]">{project.title}</h1>
         </FadeUp>
         <FadeUp delay={0.2}>
-          <p className="text-base text-gray-800 dark:text-gray-400 md:max-w-md lg:max-w-none">{project.description}</p>
+          <p className="text-base text-gray-800 dark:text-gray-400 md:max-w-md lg:max-w-xl">{project.description}</p>
         </FadeUp>
         </div>
         <div className="flex gap-4 items-center">

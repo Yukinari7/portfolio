@@ -55,7 +55,7 @@ export default function Projects() {
                     })}
                   </div>
                   </div>
-                  <p className="text-base text-gray-700 dark:text-gray-400 font-semibol">{project.description}</p>
+                  <p className="text-base text-gray-700 dark:text-gray-400 line-clamp-3">{project.description}</p>
                   <div className="flex flex-wrap gap-2 text-sm">
                     {project.tools.map((tool, index)=>{
                       const Icon = tool.icon;
