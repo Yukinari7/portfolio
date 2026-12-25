@@ -35,7 +35,7 @@ const [show, setShow] = useState(false);
         : { opacity: 0, y: 60, filter: "blur(10px)" }
         }
   transition={{type: "spring", stiffness: 160, damping: 15, delay: startAnimation ? 0.25 : 0, bounce: 0.8,}}>
-  FullStack Dev.
+  Frontend Dev.
 </motion.span>
     <Link href='/about' className="relative h-12 w-12 md:h-14 md:w-14 lg:h-12 lg:w-12 overflow-hidden rounded-lg border dark:border-white border-gray-400 hidden md:flex">
       <Image

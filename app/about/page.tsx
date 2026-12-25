@@ -39,7 +39,7 @@ useEffect (()=> {
             </FadeUp>
             <FadeUp delay={0.3}>
             <p className="md:flex hidden max-w-sm lg:max-w-md">I design and develop modern 
-          full-stack applications that combine speed, usability and clean engineering for real world impact.</p>
+          front-end applications that combine speed, usability and clean engineering for real world impact.</p>
           </FadeUp>
           </div>
           <FadeUp delay={0.6}>
@@ -50,7 +50,7 @@ useEffect (()=> {
         </div>
         <FadeUp delay={0.3}>
         <p className="flex md:hidden md:text-xl max-w-sm lg:max-w-md mt-10">I design and develop modern 
-          full-stack applications that combine speed, usability and clean engineering for real world impact.</p>
+          front-end applications that combine speed, usability and clean engineering for real world impact.</p>
           </FadeUp>
       </div>
       <div className="w-[90%] mx-auto relative">
