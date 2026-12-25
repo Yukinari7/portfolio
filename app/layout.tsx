@@ -50,13 +50,13 @@ const epilogue = localFont({
 //});
 
 export const metadata: Metadata = {
-  title: "Emem Princeson | FullStack Developer",
-  description: "A full stack developer building visually refined, high-performance web experiences focused on modern design, seamless interactions and impactful user experience.",
-  keywords: ["fullstack developer", "Emem Princeson", "web developer", "React", "Next.js", "JavaScript", "portfolio"],
+  title: "Emem Princeson | Front-End Developer",
+  description: "A front-end developer building visually refined, high-performance web experiences focused on modern design, seamless interactions and impactful user experience.",
+  keywords: ["front-end developer", "Emem Princeson", "web developer", "React", "Next.js", "JavaScript", "portfolio"],
   authors: [{ name: "Emem Princeson" }],
   openGraph: {
-    title: "Emem Princeson | FullStack Developer",
-    description: "A full stack developer building visually refined, high-performance web experiences.",
+    title: "Emem Princeson | Front-End Developer",
+    description: "A front-end developer building visually refined, high-performance web experiences.",
     type: "website",
     locale: "en_US",
     url: "https://ememprinceson.vercel.app",
@@ -64,8 +64,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Emem Princeson | FullStack Developer",
-    description: "A full stack developer building visually refined, high-performance web experiences.",
+    title: "Emem Princeson | Front-End Developer",
+    description: "A front-end developer building visually refined, high-performance web experiences.",
   },
   robots: {
     index: true,
